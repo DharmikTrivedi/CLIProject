@@ -1,0 +1,2 @@
+Initial project plan: Set up workspace, organize files, and prepare documentation.
+Remember to review project requirements before Friday.
