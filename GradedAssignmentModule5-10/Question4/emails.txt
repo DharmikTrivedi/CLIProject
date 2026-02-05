@@ -1,0 +1,12 @@
+john123@gmail.com
+abc@xyz.com
+hello.world@domain.com
+user99@test.com
+invalid-email
+123@abc
+abc@xyz.com
+user_1@domain.com
+test@domain.co
+mark42@site.com
+@missinguser.com
+missingdomain@

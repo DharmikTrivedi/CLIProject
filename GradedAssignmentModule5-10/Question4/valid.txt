@@ -1,0 +1,4 @@
+abc@xyz.com
+john123@gmail.com
+mark42@site.com
+user99@test.com

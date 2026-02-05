@@ -1,0 +1,7 @@
+hello.world@domain.com
+invalid-email
+123@abc
+user_1@domain.com
+test@domain.co
+@missinguser.com
+missingdomain@
